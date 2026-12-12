@@ -5,13 +5,13 @@
 class Miabi < Formula
   desc "Command-line client for the Miabi control panel"
   homepage "https://miabi.io"
-  version "0.26.2"
+  version "0.26.3"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/miabi-io/cli/releases/download/v0.26.2/miabi_0.26.2_darwin_amd64.tar.gz"
-      sha256 "70c6c1229bb38fbeb7807136d869619e51856b51164621a1963a8056ae4c6eaf"
+      url "https://github.com/miabi-io/cli/releases/download/v0.26.3/miabi_0.26.3_darwin_amd64.tar.gz"
+      sha256 "7aa6b175c887658dfb7254e208649a72847bd92040ca52115c56fa25418f186c"
 
       define_method(:install) do
         bin.install "miabi"
@@ -19,8 +19,8 @@ class Miabi < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/miabi-io/cli/releases/download/v0.26.2/miabi_0.26.2_darwin_arm64.tar.gz"
-      sha256 "e020c06339e138478d26f98cdc1e392a13d4d45d7767b42d0a09b6c977608c35"
+      url "https://github.com/miabi-io/cli/releases/download/v0.26.3/miabi_0.26.3_darwin_arm64.tar.gz"
+      sha256 "de36e0171f341440746874b145b6cf7055ddec42620305b839dca8a4cdffa92c"
 
       define_method(:install) do
         bin.install "miabi"
@@ -31,24 +31,24 @@ class Miabi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/miabi-io/cli/releases/download/v0.26.2/miabi_0.26.2_linux_amd64.tar.gz"
-      sha256 "035503224422a52622533e5bfe5dff8d918b30cba397400024c311b2f3dc61d7"
+      url "https://github.com/miabi-io/cli/releases/download/v0.26.3/miabi_0.26.3_linux_amd64.tar.gz"
+      sha256 "a7129540f679ce99a7a954acdd468c49431182d124e908e05be065a5849da436"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/miabi-io/cli/releases/download/v0.26.2/miabi_0.26.2_linux_armv6.tar.gz"
-      sha256 "a9654065d86b0aa0d2de4611653d0d4adf4f506b11ffc14b8ba26464d0f371ae"
+      url "https://github.com/miabi-io/cli/releases/download/v0.26.3/miabi_0.26.3_linux_armv6.tar.gz"
+      sha256 "503deffb5c20e882ee4327c963ae455cc78983ad78ff62eb603f0edf7c2f1edc"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/miabi-io/cli/releases/download/v0.26.2/miabi_0.26.2_linux_arm64.tar.gz"
-      sha256 "0610eb8cd19721b7f9ad19031dac346b5c8d8cd32fe6f05f771515517dfc26df"
+      url "https://github.com/miabi-io/cli/releases/download/v0.26.3/miabi_0.26.3_linux_arm64.tar.gz"
+      sha256 "24062a4642f5623eeb4a134d77d502b1a8ebccdce1d8637a85bf8f55bdefbb93"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
