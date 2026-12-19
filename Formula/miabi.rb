@@ -11,7 +11,7 @@ class Miabi < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/miabi-io/cli/releases/download/v0.28.0/miabi_0.28.0_darwin_amd64.tar.gz"
-      sha256 "2735b7b6c9557773f0033fb33c8b4ce397fa02a5a7a3f302a4b19f197bf76ada"
+      sha256 "fa6b4adc5b4e9cbce652294fba508ef35edd9fb35e7c0c95dd5e2a8902aacb85"
 
       define_method(:install) do
         bin.install "miabi"
@@ -20,7 +20,7 @@ class Miabi < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/miabi-io/cli/releases/download/v0.28.0/miabi_0.28.0_darwin_arm64.tar.gz"
-      sha256 "16927b93dd917fde2277fb064346e6720e75a811de10a1363a74b7d61d9ad0ea"
+      sha256 "9b2a1c04670921a3ac9fa159e057c8d2479640571c88fd75b0d11e1e4a59beca"
 
       define_method(:install) do
         bin.install "miabi"
@@ -32,7 +32,7 @@ class Miabi < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/miabi-io/cli/releases/download/v0.28.0/miabi_0.28.0_linux_amd64.tar.gz"
-      sha256 "5b199fba2cdf68d0173064191a1767e19d6d9686fbc8622e2a35cd6f73da9e00"
+      sha256 "14db35342dce206a24e7abd76673a2e5e043eaa88f672b3a83f412157c04b889"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
@@ -40,7 +40,7 @@ class Miabi < Formula
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       url "https://github.com/miabi-io/cli/releases/download/v0.28.0/miabi_0.28.0_linux_armv6.tar.gz"
-      sha256 "e745b8f8d1a3eafb644ae395f5baf05dc05b1fb4016242f3e61e05df5a0534a6"
+      sha256 "0ad1a13d7c4e21f21c261b47416312d9ec5d568b3fa90d72053eacf1e4f47441"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
@@ -48,7 +48,7 @@ class Miabi < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/miabi-io/cli/releases/download/v0.28.0/miabi_0.28.0_linux_arm64.tar.gz"
-      sha256 "ac0a3d5c89e62a860874764b0166edc97d4bf1357acd769d80ac25e17d85a884"
+      sha256 "4c568817f625b941df385315882823d21f349145c124aa503436c260778615cc"
       define_method(:install) do
         bin.install "miabi"
         generate_completions_from_executable(bin/"miabi", "completion")
